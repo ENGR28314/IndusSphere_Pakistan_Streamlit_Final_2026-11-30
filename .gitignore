@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+.streamlit/secrets.toml
+.DS_Store
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# Hybrid Next.js frontend
+web/node_modules/
+web/.next/
+web/out/
+web/.env.local
+web/.env*.local
+# Python API local environment
+api/.venv/
+api/__pycache__/
+api/.env

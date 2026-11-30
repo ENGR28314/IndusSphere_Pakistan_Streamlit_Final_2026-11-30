@@ -1,0 +1,1 @@
+The creator portrait is stored once at assets/engineer_portrait.jpg and loaded from disk by app.py; it is not embedded as base64 in the application source.
