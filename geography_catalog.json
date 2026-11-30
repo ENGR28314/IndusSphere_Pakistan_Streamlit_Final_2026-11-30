@@ -1,0 +1,2940 @@
+{
+  "metadata": {
+    "title": "IndusSphere Pakistan Geographic Intelligence Portal",
+    "description": "Interactive reference map assembled from existing IndusSphere inventories and representative coordinates.",
+    "coordinate_order": "latitude, longitude",
+    "map_extent": {
+      "west": 60.0,
+      "east": 78.8,
+      "south": 23.0,
+      "north": 37.5
+    },
+    "layers": [
+      "administrative_regions",
+      "rivers",
+      "canals",
+      "confluences",
+      "dams",
+      "barrages",
+      "lakes",
+      "deserts",
+      "forests",
+      "parks",
+      "glaciers",
+      "hydropower_projects",
+      "solar_projects"
+    ],
+    "feature_count": 188,
+    "limitations": [
+      "Administrative regions are representative locator points, not province or territory boundary polygons.",
+      "River and canal paths are simplified display traces, not surveyed engineering centerlines.",
+      "Lake, desert, forest, park, glacier, dam, barrage and project point locations are representative map locations, not surveyed extents.",
+      "No SEBAL ET raster is fabricated; add a genuine GEE export or user-uploaded geospatial raster/vector layer to display ET."
+    ]
+  },
+  "features": [
+    {
+      "id": "administrative_regions-1",
+      "layer": "administrative_regions",
+      "name": "Punjab",
+      "lat": 31.17,
+      "lon": 72.7,
+      "description": "Province locator; not an administrative boundary",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "administrative_regions-2",
+      "layer": "administrative_regions",
+      "name": "Sindh",
+      "lat": 26.8,
+      "lon": 68.9,
+      "description": "Province locator; not an administrative boundary",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "administrative_regions-3",
+      "layer": "administrative_regions",
+      "name": "Khyber Pakhtunkhwa",
+      "lat": 34.15,
+      "lon": 71.75,
+      "description": "Province locator; not an administrative boundary",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "administrative_regions-4",
+      "layer": "administrative_regions",
+      "name": "Balochistan",
+      "lat": 28.5,
+      "lon": 66.5,
+      "description": "Province locator; not an administrative boundary",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "administrative_regions-5",
+      "layer": "administrative_regions",
+      "name": "Gilgit-Baltistan",
+      "lat": 35.9,
+      "lon": 74.3,
+      "description": "Administrative territory locator; not a boundary",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "administrative_regions-6",
+      "layer": "administrative_regions",
+      "name": "Azad Jammu & Kashmir",
+      "lat": 34.25,
+      "lon": 73.8,
+      "description": "Administrative territory locator; not a boundary",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "administrative_regions-7",
+      "layer": "administrative_regions",
+      "name": "Islamabad Capital Territory",
+      "lat": 33.69,
+      "lon": 73.06,
+      "description": "Capital territory locator; not a boundary",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "river-8",
+      "layer": "rivers",
+      "name": "Indus",
+      "path": [
+        [
+          35.9,
+          74.58
+        ],
+        [
+          35.62,
+          73.62
+        ],
+        [
+          34.08,
+          72.7
+        ],
+        [
+          33.99,
+          72.24
+        ],
+        [
+          32.44,
+          71.39
+        ],
+        [
+          30.7,
+          70.65
+        ],
+        [
+          28.43,
+          69.74
+        ],
+        [
+          27.71,
+          68.86
+        ],
+        [
+          25.38,
+          68.31
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-9",
+      "layer": "rivers",
+      "name": "Jhelum",
+      "path": [
+        [
+          34.37,
+          73.47
+        ],
+        [
+          34.15,
+          73.76
+        ],
+        [
+          33.15,
+          73.65
+        ],
+        [
+          32.77,
+          73.45
+        ],
+        [
+          31.24,
+          72.12
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-10",
+      "layer": "rivers",
+      "name": "Chenab",
+      "path": [
+        [
+          32.67,
+          74.46
+        ],
+        [
+          32.41,
+          73.75
+        ],
+        [
+          32.22,
+          73.75
+        ],
+        [
+          31.24,
+          72.12
+        ],
+        [
+          29.35,
+          71.05
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-11",
+      "layer": "rivers",
+      "name": "Ravi",
+      "path": [
+        [
+          32.67,
+          74.2
+        ],
+        [
+          31.22,
+          73.84
+        ],
+        [
+          30.49,
+          72.21
+        ],
+        [
+          29.35,
+          71.05
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-12",
+      "layer": "rivers",
+      "name": "Sutlej",
+      "path": [
+        [
+          30.66,
+          73.08
+        ],
+        [
+          29.91,
+          72.26
+        ],
+        [
+          29.35,
+          71.05
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-13",
+      "layer": "rivers",
+      "name": "Kabul",
+      "path": [
+        [
+          34.15,
+          71.78
+        ],
+        [
+          33.99,
+          72.24
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-14",
+      "layer": "rivers",
+      "name": "Swat",
+      "path": [
+        [
+          35.0,
+          72.25
+        ],
+        [
+          34.45,
+          71.95
+        ],
+        [
+          34.15,
+          71.78
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-15",
+      "layer": "rivers",
+      "name": "Kurram",
+      "path": [
+        [
+          33.8,
+          69.95
+        ],
+        [
+          33.6,
+          70.55
+        ],
+        [
+          33.4,
+          71.2
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-16",
+      "layer": "rivers",
+      "name": "Gomal",
+      "path": [
+        [
+          32.9,
+          69.4
+        ],
+        [
+          32.65,
+          70.25
+        ],
+        [
+          32.45,
+          71.2
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-17",
+      "layer": "rivers",
+      "name": "Hingol",
+      "path": [
+        [
+          27.6,
+          65.7
+        ],
+        [
+          26.8,
+          65.6
+        ],
+        [
+          25.55,
+          65.5
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-18",
+      "layer": "rivers",
+      "name": "Hub",
+      "path": [
+        [
+          26.6,
+          66.7
+        ],
+        [
+          25.95,
+          66.4
+        ],
+        [
+          24.9,
+          66.75
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-19",
+      "layer": "rivers",
+      "name": "Shigar River",
+      "path": [
+        [
+          35.72,
+          76.31
+        ],
+        [
+          35.55,
+          75.85
+        ],
+        [
+          35.45,
+          75.7
+        ],
+        [
+          35.45,
+          75.65
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-20",
+      "layer": "rivers",
+      "name": "Kunhar River",
+      "path": [
+        [
+          35.05,
+          73.95
+        ],
+        [
+          34.75,
+          73.65
+        ],
+        [
+          34.45,
+          73.5
+        ],
+        [
+          34.37,
+          73.47
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-21",
+      "layer": "rivers",
+      "name": "Haro River",
+      "path": [
+        [
+          34.1,
+          72.95
+        ],
+        [
+          33.95,
+          72.7
+        ],
+        [
+          33.8,
+          72.5
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-22",
+      "layer": "rivers",
+      "name": "Korang River",
+      "path": [
+        [
+          33.8,
+          73.15
+        ],
+        [
+          33.7,
+          73.1
+        ],
+        [
+          33.6,
+          73.2
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-23",
+      "layer": "rivers",
+      "name": "Tawi River",
+      "path": [
+        [
+          32.95,
+          74.9
+        ],
+        [
+          32.75,
+          74.8
+        ],
+        [
+          32.55,
+          74.75
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-24",
+      "layer": "rivers",
+      "name": "Manawar Tawi River",
+      "path": [
+        [
+          32.9,
+          74.95
+        ],
+        [
+          32.75,
+          74.85
+        ],
+        [
+          32.65,
+          74.8
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-25",
+      "layer": "rivers",
+      "name": "Tochi River (Gambila River)",
+      "path": [
+        [
+          33.45,
+          70.2
+        ],
+        [
+          33.35,
+          70.65
+        ],
+        [
+          33.2,
+          71.05
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-26",
+      "layer": "rivers",
+      "name": "Chitral River (Kunar River)",
+      "path": [
+        [
+          36.25,
+          71.75
+        ],
+        [
+          35.85,
+          71.78
+        ],
+        [
+          35.45,
+          71.8
+        ],
+        [
+          35.0,
+          71.7
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-27",
+      "layer": "rivers",
+      "name": "Panjkura River",
+      "path": [
+        [
+          36.0,
+          71.7
+        ],
+        [
+          35.65,
+          71.8
+        ],
+        [
+          35.25,
+          71.9
+        ],
+        [
+          34.7,
+          71.85
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-28",
+      "layer": "rivers",
+      "name": "Bara River",
+      "path": [
+        [
+          34.0,
+          71.0
+        ],
+        [
+          33.9,
+          71.35
+        ],
+        [
+          33.95,
+          71.7
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-29",
+      "layer": "rivers",
+      "name": "River Jindi (Kot & Manzari Baba)",
+      "path": [
+        [
+          34.3,
+          71.75
+        ],
+        [
+          34.2,
+          71.8
+        ],
+        [
+          34.15,
+          71.78
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-30",
+      "layer": "rivers",
+      "name": "Lutkho River (Garam Chashma River)",
+      "path": [
+        [
+          36.0,
+          71.2
+        ],
+        [
+          35.9,
+          71.5
+        ],
+        [
+          35.85,
+          71.78
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-31",
+      "layer": "rivers",
+      "name": "Siran River (Sirin River)",
+      "path": [
+        [
+          34.85,
+          73.4
+        ],
+        [
+          34.55,
+          72.95
+        ],
+        [
+          34.2,
+          72.65
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-32",
+      "layer": "rivers",
+      "name": "Tangir River",
+      "path": [
+        [
+          35.45,
+          73.45
+        ],
+        [
+          35.25,
+          73.55
+        ],
+        [
+          35.1,
+          73.6
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-33",
+      "layer": "rivers",
+      "name": "Astore River",
+      "path": [
+        [
+          35.45,
+          74.9
+        ],
+        [
+          35.3,
+          74.75
+        ],
+        [
+          35.1,
+          74.65
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-34",
+      "layer": "rivers",
+      "name": "Naltar River",
+      "path": [
+        [
+          36.1,
+          74.2
+        ],
+        [
+          36.0,
+          74.3
+        ],
+        [
+          35.92,
+          74.38
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-35",
+      "layer": "rivers",
+      "name": "Misga River",
+      "path": [
+        [
+          36.7,
+          74.8
+        ],
+        [
+          36.55,
+          74.7
+        ],
+        [
+          36.45,
+          74.65
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-36",
+      "layer": "rivers",
+      "name": "Ishkumhan River",
+      "path": [
+        [
+          36.45,
+          73.7
+        ],
+        [
+          36.2,
+          73.9
+        ],
+        [
+          36.0,
+          74.1
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-37",
+      "layer": "rivers",
+      "name": "Satpara Stream (Satpar Cho)",
+      "path": [
+        [
+          35.2,
+          75.25
+        ],
+        [
+          35.2,
+          75.3
+        ],
+        [
+          35.18,
+          75.35
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-38",
+      "layer": "rivers",
+      "name": "Hispar River",
+      "path": [
+        [
+          36.1,
+          75.2
+        ],
+        [
+          36.0,
+          75.0
+        ],
+        [
+          35.92,
+          74.7
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-39",
+      "layer": "rivers",
+      "name": "Shimshal River (Shingshal River)",
+      "path": [
+        [
+          36.55,
+          75.3
+        ],
+        [
+          36.35,
+          75.0
+        ],
+        [
+          36.15,
+          74.8
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-40",
+      "layer": "rivers",
+      "name": "Chapursan River",
+      "path": [
+        [
+          36.8,
+          74.6
+        ],
+        [
+          36.55,
+          74.6
+        ],
+        [
+          36.35,
+          74.7
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-41",
+      "layer": "rivers",
+      "name": "Khunjerab River",
+      "path": [
+        [
+          36.85,
+          75.4
+        ],
+        [
+          36.65,
+          75.0
+        ],
+        [
+          36.45,
+          74.85
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-42",
+      "layer": "rivers",
+      "name": "Yasin River",
+      "path": [
+        [
+          36.45,
+          73.6
+        ],
+        [
+          36.2,
+          73.75
+        ],
+        [
+          36.0,
+          74.1
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-43",
+      "layer": "rivers",
+      "name": "Braldu River",
+      "path": [
+        [
+          35.9,
+          76.0
+        ],
+        [
+          35.7,
+          75.85
+        ],
+        [
+          35.5,
+          75.7
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-44",
+      "layer": "rivers",
+      "name": "Saltoro River",
+      "path": [
+        [
+          35.5,
+          76.9
+        ],
+        [
+          35.4,
+          76.55
+        ],
+        [
+          35.35,
+          76.2
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-45",
+      "layer": "rivers",
+      "name": "Hushe River",
+      "path": [
+        [
+          35.4,
+          76.45
+        ],
+        [
+          35.3,
+          76.15
+        ],
+        [
+          35.25,
+          75.95
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-46",
+      "layer": "rivers",
+      "name": "Shingo River",
+      "path": [
+        [
+          35.25,
+          75.8
+        ],
+        [
+          35.15,
+          75.5
+        ],
+        [
+          35.1,
+          75.2
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-47",
+      "layer": "rivers",
+      "name": "Rakshan River",
+      "path": [
+        [
+          27.8,
+          64.9
+        ],
+        [
+          27.3,
+          64.7
+        ],
+        [
+          26.9,
+          64.5
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-48",
+      "layer": "rivers",
+      "name": "Beji River",
+      "path": [
+        [
+          29.9,
+          67.2
+        ],
+        [
+          29.7,
+          67.0
+        ],
+        [
+          29.5,
+          66.8
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-49",
+      "layer": "rivers",
+      "name": "Anambar River",
+      "path": [
+        [
+          30.1,
+          67.7
+        ],
+        [
+          29.9,
+          67.5
+        ],
+        [
+          29.7,
+          67.3
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-50",
+      "layer": "rivers",
+      "name": "Loralai River",
+      "path": [
+        [
+          30.6,
+          68.0
+        ],
+        [
+          30.3,
+          67.7
+        ],
+        [
+          29.95,
+          67.4
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-51",
+      "layer": "rivers",
+      "name": "Loe Manda River",
+      "path": [
+        [
+          31.0,
+          68.5
+        ],
+        [
+          30.7,
+          68.2
+        ],
+        [
+          30.4,
+          67.9
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "river-52",
+      "layer": "rivers",
+      "name": "Hakra River",
+      "path": [
+        [
+          29.9,
+          73.0
+        ],
+        [
+          28.8,
+          71.8
+        ],
+        [
+          27.8,
+          70.9
+        ]
+      ],
+      "description": "Simplified display path from the existing project; not an engineering centreline.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-53",
+      "layer": "canals",
+      "name": "Chashma-Jhelum Link",
+      "path": [
+        [
+          32.44,
+          71.39
+        ],
+        [
+          32.55,
+          72.0
+        ],
+        [
+          32.75,
+          72.75
+        ],
+        [
+          32.77,
+          73.45
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-54",
+      "layer": "canals",
+      "name": "Rasul-Qadirabad Link",
+      "path": [
+        [
+          32.77,
+          73.45
+        ],
+        [
+          32.55,
+          73.7
+        ],
+        [
+          32.4,
+          73.8
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-55",
+      "layer": "canals",
+      "name": "Marala-Ravi Link",
+      "path": [
+        [
+          32.67,
+          74.46
+        ],
+        [
+          32.4,
+          74.05
+        ],
+        [
+          31.9,
+          73.9
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-56",
+      "layer": "canals",
+      "name": "Qadirabad-Balloki Link",
+      "path": [
+        [
+          32.4,
+          73.8
+        ],
+        [
+          31.9,
+          73.8
+        ],
+        [
+          31.4,
+          73.8
+        ],
+        [
+          31.22,
+          73.84
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-57",
+      "layer": "canals",
+      "name": "Balloki-Sulemanki Link",
+      "path": [
+        [
+          31.22,
+          73.84
+        ],
+        [
+          30.7,
+          73.4
+        ],
+        [
+          30.3,
+          73.1
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-58",
+      "layer": "canals",
+      "name": "Trimmu-Sidhnai Link",
+      "path": [
+        [
+          31.24,
+          72.12
+        ],
+        [
+          30.8,
+          72.1
+        ],
+        [
+          30.49,
+          72.21
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-59",
+      "layer": "canals",
+      "name": "Sidhnai-Melsi-Bahawalpur",
+      "path": [
+        [
+          30.49,
+          72.21
+        ],
+        [
+          30.2,
+          71.8
+        ],
+        [
+          29.8,
+          71.6
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "canal-60",
+      "layer": "canals",
+      "name": "Taunsa-Panjnad Link",
+      "path": [
+        [
+          30.7,
+          70.65
+        ],
+        [
+          30.2,
+          70.85
+        ],
+        [
+          29.35,
+          71.05
+        ]
+      ],
+      "description": "Simplified link-canal display path; not a surveyed alignment.",
+      "source": "interactive_pakistan_map.py",
+      "geometry_type": "line",
+      "location_quality": "schematic"
+    },
+    {
+      "id": "confluences-61",
+      "layer": "confluences",
+      "name": "Indus + Kabul (Attock)",
+      "lat": 33.99,
+      "lon": 72.24,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-62",
+      "layer": "confluences",
+      "name": "Neelum + Jhelum (Muzaffarabad)",
+      "lat": 34.37,
+      "lon": 73.47,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-63",
+      "layer": "confluences",
+      "name": "Jhelum + Chenab (Trimmu/Jhang system)",
+      "lat": 31.24,
+      "lon": 72.12,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-64",
+      "layer": "confluences",
+      "name": "Sutlej + Chenab (Panjnad)",
+      "lat": 29.35,
+      "lon": 71.05,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-65",
+      "layer": "confluences",
+      "name": "Panjnad + Indus (Mithankot)",
+      "lat": 28.94,
+      "lon": 70.58,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-66",
+      "layer": "confluences",
+      "name": "Swat + Kabul",
+      "lat": 34.15,
+      "lon": 71.78,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-67",
+      "layer": "confluences",
+      "name": "Gilgit + Indus",
+      "lat": 35.9,
+      "lon": 74.58,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-68",
+      "layer": "confluences",
+      "name": "Hunza + Gilgit",
+      "lat": 35.91386,
+      "lon": 74.36928,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-69",
+      "layer": "confluences",
+      "name": "Shyok + Indus",
+      "lat": 35.23043,
+      "lon": 75.94223,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "confluences-70",
+      "layer": "confluences",
+      "name": "Ravi + Chenab",
+      "lat": 30.72,
+      "lon": 71.82,
+      "description": "Representative confluence locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-71",
+      "layer": "lakes",
+      "name": "Attabad Lake",
+      "lat": 36.333,
+      "lon": 74.826,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-72",
+      "layer": "lakes",
+      "name": "Saiful Muluk",
+      "lat": 34.881,
+      "lon": 73.694,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-73",
+      "layer": "lakes",
+      "name": "Sheosar Lake",
+      "lat": 35.133,
+      "lon": 75.561,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-74",
+      "layer": "lakes",
+      "name": "Satpara Lake",
+      "lat": 35.213,
+      "lon": 75.207,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-75",
+      "layer": "lakes",
+      "name": "Upper Kachura Lake",
+      "lat": 35.466,
+      "lon": 75.414,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-76",
+      "layer": "lakes",
+      "name": "Rama Lake",
+      "lat": 35.43,
+      "lon": 74.694,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-77",
+      "layer": "lakes",
+      "name": "Manchar Lake",
+      "lat": 26.42,
+      "lon": 67.87,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-78",
+      "layer": "lakes",
+      "name": "Keenjhar Lake",
+      "lat": 24.806,
+      "lon": 67.447,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-79",
+      "layer": "lakes",
+      "name": "Haleji Lake",
+      "lat": 24.8,
+      "lon": 67.56,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-80",
+      "layer": "lakes",
+      "name": "Hanna Lake",
+      "lat": 30.262,
+      "lon": 67.04,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-81",
+      "layer": "lakes",
+      "name": "Rawal Lake",
+      "lat": 33.693,
+      "lon": 73.127,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-82",
+      "layer": "lakes",
+      "name": "Khanpur Lake",
+      "lat": 33.817,
+      "lon": 72.93,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "lakes-83",
+      "layer": "lakes",
+      "name": "Chotiari Reservoir",
+      "lat": 26.15,
+      "lon": 68.7,
+      "description": "Representative lake location; verify shoreline polygon from authoritative GIS data",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-84",
+      "layer": "forests",
+      "name": "Changa Manga",
+      "lat": 31.08,
+      "lon": 73.97,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-85",
+      "layer": "forests",
+      "name": "Ziarat Juniper Forest",
+      "lat": 30.38,
+      "lon": 67.72,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-86",
+      "layer": "forests",
+      "name": "Ushu Forest",
+      "lat": 35.55,
+      "lon": 72.55,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-87",
+      "layer": "forests",
+      "name": "Dir Forests",
+      "lat": 35.2,
+      "lon": 71.88,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-88",
+      "layer": "forests",
+      "name": "Soon Valley Forests",
+      "lat": 32.48,
+      "lon": 72.26,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-89",
+      "layer": "forests",
+      "name": "Mukshpuri Forest",
+      "lat": 34.35,
+      "lon": 73.39,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-90",
+      "layer": "forests",
+      "name": "Rama Meadows / Forest",
+      "lat": 35.43,
+      "lon": 74.69,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-91",
+      "layer": "forests",
+      "name": "Kalam Forests",
+      "lat": 35.49,
+      "lon": 72.58,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-92",
+      "layer": "forests",
+      "name": "Chitral Forests",
+      "lat": 35.85,
+      "lon": 71.78,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "forests-93",
+      "layer": "forests",
+      "name": "Margalla Hills",
+      "lat": 33.74,
+      "lon": 73.02,
+      "description": "Representative forest location; not forest extent",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "glaciers-94",
+      "layer": "glaciers",
+      "name": "Baltoro Glacier",
+      "lat": 35.72,
+      "lon": 76.31,
+      "description": "Representative cryosphere location; not glacier outline",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "glaciers-95",
+      "layer": "glaciers",
+      "name": "Biafo Glacier",
+      "lat": 35.95,
+      "lon": 75.78,
+      "description": "Representative cryosphere location; not glacier outline",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "glaciers-96",
+      "layer": "glaciers",
+      "name": "Hispar Glacier",
+      "lat": 36.0,
+      "lon": 75.8,
+      "description": "Representative cryosphere location; not glacier outline",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "glaciers-97",
+      "layer": "glaciers",
+      "name": "Batura Glacier",
+      "lat": 36.52,
+      "lon": 74.76,
+      "description": "Representative cryosphere location; not glacier outline",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "glaciers-98",
+      "layer": "glaciers",
+      "name": "Passu Glacier",
+      "lat": 36.47,
+      "lon": 74.89,
+      "description": "Representative cryosphere location; not glacier outline",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "glaciers-99",
+      "layer": "glaciers",
+      "name": "Siachen Glacier",
+      "lat": 35.43,
+      "lon": 77.15,
+      "description": "Representative cryosphere location; not glacier outline",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "glaciers-100",
+      "layer": "glaciers",
+      "name": "Chhota Shigri / northern cryosphere zone",
+      "lat": 35.3,
+      "lon": 76.9,
+      "description": "Representative cryosphere location; not glacier outline",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-101",
+      "layer": "dams",
+      "name": "Tarbela Dam",
+      "lat": 34.08,
+      "lon": 72.7,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-102",
+      "layer": "dams",
+      "name": "Diamer Basha Dam",
+      "lat": 35.62,
+      "lon": 73.62,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-103",
+      "layer": "dams",
+      "name": "Dasu Hydropower Project",
+      "lat": 35.25,
+      "lon": 73.55,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-104",
+      "layer": "dams",
+      "name": "Mohmand Dam",
+      "lat": 34.7,
+      "lon": 71.85,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-105",
+      "layer": "dams",
+      "name": "Warsak Dam",
+      "lat": 34.16,
+      "lon": 71.56,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-106",
+      "layer": "dams",
+      "name": "Mangla Dam",
+      "lat": 33.15,
+      "lon": 73.65,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-107",
+      "layer": "dams",
+      "name": "Nai Gaj Dam",
+      "lat": 27.65,
+      "lon": 67.5,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-108",
+      "layer": "dams",
+      "name": "Naulong Dam",
+      "lat": 29.35,
+      "lon": 67.65,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "dams-109",
+      "layer": "dams",
+      "name": "Kurram Tangi Dam",
+      "lat": 32.93,
+      "lon": 70.25,
+      "description": "Existing project map locator; confirm current project status from source records",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-110",
+      "layer": "barrages",
+      "name": "Nowshera Headworks",
+      "lat": 34.01,
+      "lon": 72.0,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-111",
+      "layer": "barrages",
+      "name": "Chashma Barrage",
+      "lat": 32.44,
+      "lon": 71.39,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-112",
+      "layer": "barrages",
+      "name": "Rasul Barrage",
+      "lat": 32.77,
+      "lon": 73.45,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-113",
+      "layer": "barrages",
+      "name": "Marala Headworks",
+      "lat": 32.67,
+      "lon": 74.46,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-114",
+      "layer": "barrages",
+      "name": "Khanki Barrage",
+      "lat": 32.38,
+      "lon": 73.82,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-115",
+      "layer": "barrages",
+      "name": "Qadirabad Barrage",
+      "lat": 32.27,
+      "lon": 73.71,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-116",
+      "layer": "barrages",
+      "name": "Trimmu Barrage",
+      "lat": 31.24,
+      "lon": 72.12,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-117",
+      "layer": "barrages",
+      "name": "Balloki Headworks",
+      "lat": 31.22,
+      "lon": 73.84,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-118",
+      "layer": "barrages",
+      "name": "Sidhnai Barrage",
+      "lat": 30.49,
+      "lon": 72.21,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-119",
+      "layer": "barrages",
+      "name": "Sulemanki Barrage",
+      "lat": 29.93,
+      "lon": 73.03,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-120",
+      "layer": "barrages",
+      "name": "Islam Barrage",
+      "lat": 29.85,
+      "lon": 72.32,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-121",
+      "layer": "barrages",
+      "name": "Panjnad Barrage",
+      "lat": 29.35,
+      "lon": 71.05,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-122",
+      "layer": "barrages",
+      "name": "Taunsa Barrage",
+      "lat": 30.7,
+      "lon": 70.65,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-123",
+      "layer": "barrages",
+      "name": "Guddu Barrage",
+      "lat": 28.43,
+      "lon": 69.74,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-124",
+      "layer": "barrages",
+      "name": "Sukkur Barrage",
+      "lat": 27.71,
+      "lon": 68.86,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-125",
+      "layer": "barrages",
+      "name": "Kotri Barrage",
+      "lat": 25.38,
+      "lon": 68.31,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "barrages-126",
+      "layer": "barrages",
+      "name": "Jinnah Barrage",
+      "lat": 32.91853,
+      "lon": 71.52192,
+      "description": "Existing project map locator",
+      "region": "",
+      "source": "Existing IndusSphere project inventory",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "deserts-127",
+      "layer": "deserts",
+      "name": "Thar Desert",
+      "lat": 24.9,
+      "lon": 70.2,
+      "description": "Dunes, sandy plains, scrub and seasonal wetlands. Desert ecology, pastoralism and cultural tourism",
+      "region": "Sindh; Punjab",
+      "source": "data/deserts.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "deserts-128",
+      "layer": "deserts",
+      "name": "Cholistan Desert",
+      "lat": 28.6,
+      "lon": 71.4,
+      "description": "Sand dunes, desert plains and seasonal water bodies. Fort Derawar, desert tourism, livestock",
+      "region": "Punjab",
+      "source": "data/deserts.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "deserts-129",
+      "layer": "deserts",
+      "name": "Thal Desert",
+      "lat": 31.2,
+      "lon": 71.4,
+      "description": "Sand sheets and dunes between Indus and Jhelum/Chenab systems. Dryland agriculture, pastoralism and local tourism",
+      "region": "Punjab",
+      "source": "data/deserts.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "deserts-130",
+      "layer": "deserts",
+      "name": "Kharan Desert",
+      "lat": 28.6,
+      "lon": 65.4,
+      "description": "Gravel/sand desert plains and mountain margins. Desert landscape and dryland ecology",
+      "region": "Balochistan",
+      "source": "data/deserts.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "deserts-131",
+      "layer": "deserts",
+      "name": "Katpana Cold Desert",
+      "lat": 35.3,
+      "lon": 75.63,
+      "description": "High-altitude sand dunes and cold-desert terrain. Landscape tourism and high-altitude recreation",
+      "region": "Gilgit-Baltistan",
+      "source": "data/deserts.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "deserts-132",
+      "layer": "deserts",
+      "name": "Sarfaranga Cold Desert",
+      "lat": 35.45,
+      "lon": 75.65,
+      "description": "High-altitude dunes and mountain desert. Tourism and adventure landscape",
+      "region": "Gilgit-Baltistan",
+      "source": "data/deserts.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-133",
+      "layer": "parks",
+      "name": "Lal Suhanra National Park",
+      "lat": 29.35,
+      "lon": 71.75,
+      "description": "Desert, forest and wetland",
+      "region": "Punjab",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-134",
+      "layer": "parks",
+      "name": "Jallo Forest & Wildlife Park",
+      "lat": 31.58,
+      "lon": 74.45,
+      "description": "Forest, wetland and recreation",
+      "region": "Punjab",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-135",
+      "layer": "parks",
+      "name": "Kirthar National Park",
+      "lat": 25.9,
+      "lon": 67.6,
+      "description": "Mountain/desert wildlife",
+      "region": "Sindh",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-136",
+      "layer": "parks",
+      "name": "Khunjerab National Park",
+      "lat": 36.85,
+      "lon": 75.45,
+      "description": "High-altitude wildlife",
+      "region": "Gilgit-Baltistan",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-137",
+      "layer": "parks",
+      "name": "Chitral Gol National Park",
+      "lat": 35.9,
+      "lon": 71.75,
+      "description": "Mountain wildlife",
+      "region": "Khyber Pakhtunkhwa",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-138",
+      "layer": "parks",
+      "name": "Hingol National Park",
+      "lat": 25.5,
+      "lon": 65.5,
+      "description": "Coastal/desert/mountain",
+      "region": "Balochistan",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-139",
+      "layer": "parks",
+      "name": "Hazarganji-Chiltan National Park",
+      "lat": 30.15,
+      "lon": 66.9,
+      "description": "Mountain wildlife",
+      "region": "Balochistan",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-140",
+      "layer": "parks",
+      "name": "Machiara National Park",
+      "lat": 34.55,
+      "lon": 73.65,
+      "description": "Mountain forest",
+      "region": "Azad Jammu & Kashmir",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "parks-141",
+      "layer": "parks",
+      "name": "Margalla Hills National Park",
+      "lat": 33.74,
+      "lon": 73.05,
+      "description": "Subtropical hills",
+      "region": "Islamabad Capital Territory",
+      "source": "data/parks_catalog.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-142",
+      "layer": "hydropower_projects",
+      "name": "Uri-I",
+      "lat": 34.08,
+      "lon": 74.03,
+      "description": "Status: Operational; Capacity: 480 MW; River: Jhelum. CEA hydro profile",
+      "region": "Jhelum / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-143",
+      "layer": "hydropower_projects",
+      "name": "Uri-II",
+      "lat": 34.09,
+      "lon": 74.04,
+      "description": "Status: Operational; Capacity: 240 MW; River: Jhelum. CEA hydro profile",
+      "region": "Jhelum / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-144",
+      "layer": "hydropower_projects",
+      "name": "Lower Jhelum",
+      "lat": 34.2,
+      "lon": 74.35,
+      "description": "Status: Operational; Capacity: 105 MW; River: Jhelum. CEA hydro profile",
+      "region": "Jhelum / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-145",
+      "layer": "hydropower_projects",
+      "name": "Upper Sindh-II & Extension",
+      "lat": 34.05,
+      "lon": 74.58,
+      "description": "Status: Operational; Capacity: 105 MW; River: Sindh Nallah. CEA hydro profile",
+      "region": "Jhelum / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-146",
+      "layer": "hydropower_projects",
+      "name": "Kishenganga",
+      "lat": 34.63,
+      "lon": 74.88,
+      "description": "Status: Operational; Capacity: 330 MW; River: Kishanganga. CEA hydro profile",
+      "region": "Jhelum / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-147",
+      "layer": "hydropower_projects",
+      "name": "Dulhasti",
+      "lat": 33.65,
+      "lon": 76.0,
+      "description": "Status: Operational; Capacity: 390 MW; River: Chenab. CEA hydro profile",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-148",
+      "layer": "hydropower_projects",
+      "name": "Salal I & II",
+      "lat": 33.12,
+      "lon": 74.83,
+      "description": "Status: Operational; Capacity: 690 MW; River: Chenab. CEA hydro profile",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-149",
+      "layer": "hydropower_projects",
+      "name": "Baglihar-I",
+      "lat": 33.13,
+      "lon": 75.18,
+      "description": "Status: Operational; Capacity: 450 MW; River: Chenab. CEA hydro profile",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-150",
+      "layer": "hydropower_projects",
+      "name": "Baglihar-II",
+      "lat": 33.14,
+      "lon": 75.19,
+      "description": "Status: Operational; Capacity: 450 MW; River: Chenab. CEA hydro profile",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-151",
+      "layer": "hydropower_projects",
+      "name": "Sewa-II",
+      "lat": 32.65,
+      "lon": 75.53,
+      "description": "Status: Operational; Capacity: 120 MW; River: Sewa. CEA hydro profile",
+      "region": "Ravi / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-152",
+      "layer": "hydropower_projects",
+      "name": "Pakal Dul",
+      "lat": 33.65,
+      "lon": 76.05,
+      "description": "Status: Under Construction; Capacity: 1000 MW; River: Marusudar. CEA + NHPC",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-153",
+      "layer": "hydropower_projects",
+      "name": "Parnai",
+      "lat": 33.77,
+      "lon": 74.09,
+      "description": "Status: Under Construction; Capacity: 37.5 MW; River: Suran / Parnai. CEA hydro profile; river naming normalized",
+      "region": "Jhelum / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-154",
+      "layer": "hydropower_projects",
+      "name": "Kiru",
+      "lat": 33.55,
+      "lon": 76.02,
+      "description": "Status: Under Construction; Capacity: 624 MW; River: Chenab. CEA + NHPC",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-155",
+      "layer": "hydropower_projects",
+      "name": "Ratle",
+      "lat": 33.3,
+      "lon": 75.9,
+      "description": "Status: Under Construction; Capacity: 850 MW; River: Chenab. CEA + NHPC",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-156",
+      "layer": "hydropower_projects",
+      "name": "Kwar",
+      "lat": 33.48,
+      "lon": 76.08,
+      "description": "Status: Under Construction; Capacity: 540 MW; River: Chenab. CEA + NHPC",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-157",
+      "layer": "hydropower_projects",
+      "name": "Uri-I Stage-II",
+      "lat": 34.08,
+      "lon": 74.03,
+      "description": "Status: Under Construction; Capacity: 240 MW; River: Jhelum. CEA + NHPC",
+      "region": "Jhelum / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "hydropower_projects-158",
+      "layer": "hydropower_projects",
+      "name": "Dulhasti Stage-II",
+      "lat": 33.66,
+      "lon": 76.01,
+      "description": "Status: Under Construction; Capacity: 260 MW; River: Chenab. CEA + NHPC",
+      "region": "Chenab / Indus",
+      "source": "data/india_indus_17_hydropower_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-159",
+      "layer": "solar_projects",
+      "name": "Quaid-e-Azam Solar Power Plant, Bahawalpur",
+      "lat": 29.3956,
+      "lon": 71.6836,
+      "description": "Status: Operational; Capacity: 100.0 MW; Type: Utility-scale solar PV. Punjab Energy Department lists a 100 MW project; QASP has larger phased/park capacity references.",
+      "region": "Punjab",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-160",
+      "layer": "solar_projects",
+      "name": "Quaid-e-Azam Solar Park — Zonergy blocks",
+      "lat": 29.3956,
+      "lon": 71.6836,
+      "description": "Status: Operational; Capacity: 300.0 MW; Type: Utility-scale solar PV. Punjab Energy Department lists three 100 MW COD entries.",
+      "region": "Punjab",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-161",
+      "layer": "solar_projects",
+      "name": "Zhenfa Solar Project",
+      "lat": 29.3956,
+      "lon": 71.6836,
+      "description": "Status: Operational / source-listed; Capacity: 100.0 MW; Type: Utility-scale solar PV. Listed by Punjab Energy Department.",
+      "region": "Punjab",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-162",
+      "layer": "solar_projects",
+      "name": "Solarization of 24 tertiary hospitals & 6 Daanish schools",
+      "lat": 31.5204,
+      "lon": 74.3587,
+      "description": "Status: Implementation; Capacity: 21.119 MW; Type: Public-sector solar PV. Published aggregate solar PV capacity across 24 hospitals and 6 schools.",
+      "region": "Punjab",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-163",
+      "layer": "solar_projects",
+      "name": "Solarization of 15,000 schools and 2,000 BHUs",
+      "lat": 31.5204,
+      "lon": 74.3587,
+      "description": "Status: Program; Capacity: Not specified MW; Type: Distributed solar. Program record; aggregate MW not stated on cited page.",
+      "region": "Punjab",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-164",
+      "layer": "solar_projects",
+      "name": "600 MWp Muzaffargarh Solar PV Project",
+      "lat": 30.0754,
+      "lon": 71.1921,
+      "description": "Status: Competitive-bidding / proposed; Capacity: 600.0 MW; Type: Utility-scale solar PV. NEPRA public-hearing notice for AEDB RFP.",
+      "region": "Punjab",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-165",
+      "layer": "solar_projects",
+      "name": "Helios Solar",
+      "lat": 27.7244,
+      "lon": 68.8228,
+      "description": "Status: Operational / source-listed; Capacity: 50.0 MW; Type: Utility-scale solar PV. PPIB/official planning records list Helios at Sukkur.",
+      "region": "Sindh",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-166",
+      "layer": "solar_projects",
+      "name": "Meridian Solar",
+      "lat": 27.7244,
+      "lon": 68.8228,
+      "description": "Status: Operational / source-listed; Capacity: 50.0 MW; Type: Utility-scale solar PV. PPIB/official planning records list Meridian at Sukkur.",
+      "region": "Sindh",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-167",
+      "layer": "solar_projects",
+      "name": "HNDS Solar",
+      "lat": 27.7244,
+      "lon": 68.8228,
+      "description": "Status: Operational / source-listed; Capacity: 50.0 MW; Type: Utility-scale solar PV. PPIB/official planning records list HNDS at Sukkur.",
+      "region": "Sindh",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-168",
+      "layer": "solar_projects",
+      "name": "50 MW Manjhand Solar PV Power Plant",
+      "lat": 25.926,
+      "lon": 67.9029,
+      "description": "Status: Proposed / competitive bidding; Capacity: 50.0 MW; Type: Utility-scale solar PV. NEPRA public-hearing notice for Government of Sindh project.",
+      "region": "Sindh",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-169",
+      "layer": "solar_projects",
+      "name": "Siachen Energy Ltd Solar",
+      "lat": 24.547,
+      "lon": 67.724,
+      "description": "Status: Upcoming; Capacity: 100.0 MW; Type: Utility-scale solar PV. PPIB upcoming-project portfolio as of 30 Jun 2026.",
+      "region": "Sindh",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-170",
+      "layer": "solar_projects",
+      "name": "Agriculture Tubewell Solarization Program",
+      "lat": 26.0,
+      "lon": 68.0,
+      "description": "Status: Program; Capacity: Not specified MW; Type: Agricultural distributed PV. Federal program covers Punjab, Sindh, KP and Balochistan; aggregate target is 100,000 tubewells nationally.",
+      "region": "Sindh",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-171",
+      "layer": "solar_projects",
+      "name": "Facilitation to Solar IPPs",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "description": "Status: Ongoing pipeline; Capacity: 249.5 MW; Type: Private solar IPPs. PEDO business plan portfolio total.",
+      "region": "Khyber Pakhtunkhwa",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-172",
+      "layer": "solar_projects",
+      "name": "Electrification of Villages — solar",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "description": "Status: Completed / portfolio; Capacity: 2.0 MW; Type: Distributed solar. PEDO portfolio total.",
+      "region": "Khyber Pakhtunkhwa",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-173",
+      "layer": "solar_projects",
+      "name": "Installation of Mini Grids",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "description": "Status: Ongoing; Capacity: 1.3 MW; Type: Solar mini-grids. PEDO portfolio total.",
+      "region": "Khyber Pakhtunkhwa",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-174",
+      "layer": "solar_projects",
+      "name": "Solarization of Schools & Primary Health Facilities",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "description": "Status: Ongoing; Capacity: 12.0 MW; Type: Public-sector solar PV. PEDO portfolio total.",
+      "region": "Khyber Pakhtunkhwa",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-175",
+      "layer": "solar_projects",
+      "name": "Solarization of 4,000 Masajid",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "description": "Status: Ongoing; Capacity: 7.08 MW; Type: Distributed solar. PEDO portfolio total.",
+      "region": "Khyber Pakhtunkhwa",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-176",
+      "layer": "solar_projects",
+      "name": "Agriculture Tubewell Solarization Program",
+      "lat": 34.0151,
+      "lon": 71.5249,
+      "description": "Status: Program; Capacity: Not specified MW; Type: Agricultural distributed PV. Federal program covers KP.",
+      "region": "Khyber Pakhtunkhwa",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-177",
+      "layer": "solar_projects",
+      "name": "LIEDA Solarization Project",
+      "lat": 25.028,
+      "lon": 66.8808,
+      "description": "Status: Planned / PSDP 2025-26; Capacity: 50.0 MW; Type: Industrial-estate solarization. Balochistan Energy Department lists 50 MW.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-178",
+      "layer": "solar_projects",
+      "name": "QITE Solarization Project",
+      "lat": 30.1798,
+      "lon": 66.975,
+      "description": "Status: Planned / PSDP 2025-26; Capacity: 20.0 MW; Type: Industrial-estate solarization. Balochistan Energy Department lists 20 MW.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-179",
+      "layer": "solar_projects",
+      "name": "GIEDA Solarization Project",
+      "lat": 25.1264,
+      "lon": 62.3225,
+      "description": "Status: Planned / PSDP 2025-26; Capacity: 10.0 MW; Type: Industrial-estate solarization. Balochistan Energy Department lists 10 MW.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-180",
+      "layer": "solar_projects",
+      "name": "Bostan SEZ Solarization Project",
+      "lat": 30.1667,
+      "lon": 67.0167,
+      "description": "Status: Planned / PSDP 2025-26; Capacity: 5.0 MW; Type: Industrial-estate solarization. Balochistan Energy Department lists 5 MW.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-181",
+      "layer": "solar_projects",
+      "name": "Chaghi Mining Area Solarization Project",
+      "lat": 29.3,
+      "lon": 64.4167,
+      "description": "Status: Planned / PSDP 2025-26; Capacity: 50.0 MW; Type: Mining-area solarization. Balochistan Energy Department lists 50 MW.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-182",
+      "layer": "solar_projects",
+      "name": "Roshan Balochistan — Solarization Phase I",
+      "lat": 30.1798,
+      "lon": 66.975,
+      "description": "Status: Ongoing; Capacity: Not specified MW; Type: Off-grid solar. PSDP project; cited source does not state aggregate MW.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-183",
+      "layer": "solar_projects",
+      "name": "15,000 Solar Home Systems",
+      "lat": 30.1798,
+      "lon": 66.975,
+      "description": "Status: Program / implementation; Capacity: Not specified MW; Type: Solar home systems. Energy Department reports 15,000 home solar systems under a grant-in-aid program.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-184",
+      "layer": "solar_projects",
+      "name": "Agriculture Tubewell Solarization Program",
+      "lat": 30.1798,
+      "lon": 66.975,
+      "description": "Status: Program; Capacity: Not specified MW; Type: Agricultural distributed PV. Federal program covers Balochistan.",
+      "region": "Balochistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-185",
+      "layer": "solar_projects",
+      "name": "100 MW Distributed Solar PV Plants at Various Sites",
+      "lat": 35.92,
+      "lon": 74.308,
+      "description": "Status: Under development / priority; Capacity: 100.0 MW; Type: Distributed + utility-scale solar PV. Official Planning Commission update: rooftop and utility-scale components.",
+      "region": "Gilgit-Baltistan",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-186",
+      "layer": "solar_projects",
+      "name": "Solar Energy Systems for 64 Basic Health Units",
+      "lat": 34.37,
+      "lon": 73.47,
+      "description": "Status: Approved / implementation; Capacity: Not specified MW; Type: Public-health solar PV. AJK DWP approved installation for 64 BHUs; aggregate MW not stated in cited source.",
+      "region": "Azad Jammu & Kashmir",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-187",
+      "layer": "solar_projects",
+      "name": "Judicial Academy H-8/4 300 kW Solar System",
+      "lat": 33.6938,
+      "lon": 73.0652,
+      "description": "Status: Procurement / tender; Capacity: 0.3 MW; Type: Institutional on-grid solar PV. CDA tender for a 300 kW on-grid solar panel system.",
+      "region": "Islamabad Capital Territory",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    },
+    {
+      "id": "solar_projects-188",
+      "layer": "solar_projects",
+      "name": "CDA Buildings & Street Lights Solarization",
+      "lat": 33.6844,
+      "lon": 73.0479,
+      "description": "Status: Feasibility / proposed; Capacity: Not specified MW; Type: Public infrastructure solarization. CDA board directed a feasibility study for PV installations.",
+      "region": "Islamabad Capital Territory",
+      "source": "data/pakistan_solar_projects.csv",
+      "geometry_type": "point",
+      "location_quality": "representative"
+    }
+  ]
+}
